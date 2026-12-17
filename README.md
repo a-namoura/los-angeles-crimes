@@ -1,4 +1,4 @@
-# Analyzing Crime in Los Angeles
+# Analysing Crime in Los Angeles
 
 A Python data analysis project I completed on DataCamp to explore when and where crimes are recorded in Los Angeles, along with the ages of victims.
 
